@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#060B18" />
+  <title>Privacy Policy — Neon Node: Cyber Defense</title>
+  <style>
+    :root {
+      --bg-deep: #050914;
+      --bg-surface: #0b1326;
+      --bg-card: #101b36;
+      --border-cyan: rgba(38, 230, 255, 0.32);
+      --cyan: #26e6ff;
+      --violet: #b366ff;
+      --gold: #ffd166;
+      --text-main: #edf4ff;
+      --text-muted: #9fb4d0;
+      --success: #38f2af;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(38, 230, 255, 0.10), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(179, 102, 255, 0.12), transparent 42%),
+        var(--bg-deep);
+      color: var(--text-main);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: linear-gradient(160deg, rgba(16, 27, 54, 0.96), rgba(8, 14, 30, 0.98));
+      border: 1px solid var(--border-cyan);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 0 32px rgba(38, 230, 255, 0.12);
+      margin-bottom: 24px;
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: rgba(38, 230, 255, 0.10);
+      border: 1px solid rgba(38, 230, 255, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(5, 9, 20, 0.85);
+      border: 1px solid var(--border-cyan);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(90deg, #16b8d9, #26e6ff);
+      color: #04101d;
+      box-shadow: 0 0 12px rgba(38, 230, 255, 0.4);
+    }
+
+    h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(159, 180, 208, 0.16);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .meta-grid strong {
+      color: var(--text-main);
+    }
+
+    section.card {
+      background: var(--bg-surface);
+      border: 1px solid rgba(38, 230, 255, 0.18);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    p {
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 10px;
+    }
+
+    li {
+      margin-bottom: 7px;
+      color: var(--text-main);
+    }
+
+    li strong {
+      color: #ffffff;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      color: var(--gold);
+      background: rgba(255, 209, 102, 0.10);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #7ff2ff;
+    }
+
+    .highlight-box {
+      background: rgba(56, 242, 175, 0.08);
+      border-left: 3px solid var(--success);
+      padding: 12px 14px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 10px;
+      font-size: 0.94rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    [data-lang] {
+      display: none;
+    }
+
+    body.lang-en [data-lang="en"],
+    body.lang-es [data-lang="es"] {
+      display: block;
+    }
+
+    body.lang-en span[data-lang="en"],
+    body.lang-es span[data-lang="es"] {
+      display: inline;
+    }
+
+    @media (max-width: 600px) {
+      header.hero, section.card {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body class="lang-en">
+  <div class="container">
+    <header class="hero">
+      <div class="top-bar">
+        <span class="badge">Autonomous Studio • Legal &amp; Privacy</span>
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+          <button type="button" class="lang-btn" id="btn-es" onclick="setLang('es')">Español</button>
+        </div>
+      </div>
+
+      <h1 data-lang="en">Privacy Policy — Neon Node: Cyber Defense</h1>
+      <h1 data-lang="es">Política de Privacidad — Neon Node: Cyber Defense</h1>
+
+      <p class="subtitle" data-lang="en">
+        Transparent, player-first data practices for our mobile game on Android and iOS.
+      </p>
+      <p class="subtitle" data-lang="es">
+        Prácticas transparentes y centradas en el jugador para nuestro juego móvil en Android e iOS.
+      </p>
+
+      <div class="meta-grid">
+        <div>
+          <span data-lang="en"><strong>Effective Date:</strong> December 20, 2026</span>
+          <span data-lang="es"><strong>Fecha de vigencia:</strong> 20 de diciembre de 2026</span>
+        </div>
+        <div>
+          <span data-lang="en"><strong>Package ID:</strong> <code>com.autonomousstudio.neonnode</code></span>
+          <span data-lang="es"><strong>ID de paquete:</strong> <code>com.autonomousstudio.neonnode</code></span>
+        </div>
+        <div>
+          <span data-lang="en"><strong>Contact:</strong> <a href="mailto:estebangrd@gmail.com">estebangrd@gmail.com</a></span>
+          <span data-lang="es"><strong>Contacto:</strong> <a href="mailto:estebangrd@gmail.com">estebangrd@gmail.com</a></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ENGLISH SECTION -->
+    <main data-lang="en">
+      <section class="card">
+        <h2>1. Overview &amp; Zero-PII Commitment</h2>
+        <p>
+          <strong>Autonomous Studio</strong> ("we", "our", or "us") built <strong>Neon Node: Cyber Defense</strong> as a hybrid-casual mobile game. We do <strong>not</strong> require user accounts, logins, names, phone numbers, or email addresses to play, and we do not maintain any server-side personal profile database.
+        </p>
+        <div class="highlight-box">
+          <strong>Zero Forced Ads Promise:</strong> Neon Node: Cyber Defense does not display forced interstitial ads. Rewarded video ads are strictly opt-in and only triggered when you choose to claim an optional bonus (such as x2.5 Speed Boost, x2 Offline Harvest, Emergency A.E.G.I.S. Shield Reboot, or Daily Module Summons).
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Local Game Save Data (<code>PlayerPrefs</code>)</h2>
+        <p>
+          Your game progress—including wave progression, <strong>Bits</strong>, <strong>Cyber-Cores</strong>, <strong>Gems</strong>, Workshop upgrades, Overclock tech nodes, Threat Codex discoveries, language preference (<code>en-US</code> / <code>es-419</code> / <code>pt-BR</code>), and Calm Audio mode—is stored <strong>locally on your device</strong> using Unity <code>PlayerPrefs</code>.
+        </p>
+        <p>
+          You can remove all locally stored game data at any time by clearing the app's storage in your device settings or uninstalling the application.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Advertising &amp; Google AdMob SDK (Google UMP)</h2>
+        <p>
+          When you opt in to watch rewarded video ads, the game uses the <strong>Google AdMob SDK</strong>. Depending on your region and consent choices, Google AdMob may collect and process:
+        </p>
+        <ul>
+          <li><strong>Device &amp; Advertising Identifiers:</strong> Android Advertising ID (AAID) or Apple IDFA/IDFV and App Set ID.</li>
+          <li><strong>Approximate Location &amp; Network Info:</strong> IP address (used to infer country/region for ad compliance and fraud prevention).</li>
+          <li><strong>Ad Interaction &amp; Diagnostics:</strong> Ad impressions, rewarded-completion verification, and SDK performance telemetry.</li>
+        </ul>
+        <p>
+          <strong>GDPR / EEA / UK Consent (Google UMP):</strong> Players in regulated regions are presented with the <strong>Google User Messaging Platform (UMP)</strong> consent dialog on launch to choose between personalized or non-personalized ads before any ad request is sent.
+        </p>
+        <p>
+          For details on how Google processes data, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Partner Data Disclosures</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. In-App Purchases (Google Play Billing &amp; Apple StoreKit)</h2>
+        <p>
+          Optional in-app purchases—such as the <em>No-Ads + Permanent Speed x2.5</em> pack, <em>Starter Cyber Pack</em>, <em>A.E.G.I.S. VIP Command Pass</em>, and <em>Cyber-Core Vaults</em>—are processed exclusively by <strong>Google Play Billing</strong> (Android) or <strong>Apple App Store</strong> (iOS).
+        </p>
+        <p>
+          We never receive, access, or store your credit card numbers, billing address, or payment credentials. We only receive non-personal purchase confirmation tokens to unlock your digital items.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Your Privacy Controls, Opt-Out &amp; GDPR Revocation</h2>
+        <p>You stay in full control of your privacy preferences at all times:</p>
+        <ul>
+          <li><strong>In-Game Privacy Settings:</strong> Open <code>Workshop -&gt; Privacy Settings</code> inside the app to review, change, or revoke your Google UMP ad consent choices at any time.</li>
+          <li><strong>Device-Level Ad Opt-Out:</strong> On Android, go to <em>Settings -&gt; Google -&gt; Ads -&gt; Delete advertising ID</em> (or opt out of Ads Personalization). On iOS, manage <em>Settings -&gt; Privacy &amp; Security -&gt; Tracking</em>.</li>
+          <li><strong>Ad-Free Experience:</strong> Purchasing any No-Ads entitlement disables rewarded ad prompts while keeping all bonuses unlocked.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Children's Privacy (COPPA / Target Age 13+)</h2>
+        <p>
+          Neon Node: Cyber Defense is intended for players aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe a child has provided personal data through third-party support channels, please contact us so we can promptly delete it.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Changes &amp; Contact Us</h2>
+        <p>
+          We may update this Privacy Policy as we add new features or comply with updated store regulations. The "Effective Date" at the top of this page always reflects the latest version.
+        </p>
+        <p>
+          Questions or privacy requests? Email us at <a href="mailto:estebangrd@gmail.com">estebangrd@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <!-- SPANISH SECTION -->
+    <main data-lang="es">
+      <section class="card">
+        <h2>1. Resumen y Compromiso de Cero Datos Personales</h2>
+        <p>
+          <strong>Autonomous Studio</strong> ("nosotros") desarrolló <strong>Neon Node: Cyber Defense</strong> como un videojuego móvil hybrid-casual. <strong>No</strong> solicitamos cuentas, registros, nombres, teléfonos ni correos electrónicos para jugar, ni mantenemos bases de datos personales en servidores propios.
+        </p>
+        <div class="highlight-box">
+          <strong>Promesa de Cero Anuncios Forzados:</strong> Neon Node: Cyber Defense no muestra anuncios intersticiales forzados. Los videos recompensados son 100% opcionales y solo se reproducen cuando vos elegís activar un beneficio (como Velocidad x2.5, Cosecha Offline x2, Reinicio de Escudo A.E.G.I.S. o Invocaciones Diarias).
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Guardado Local en el Dispositivo (<code>PlayerPrefs</code>)</h2>
+        <p>
+          Tu progreso—incluyendo oleadas, <strong>Bits</strong>, <strong>Núcleos</strong>, <strong>Gemas</strong>, mejoras del Taller, árbol tecnológico Overclock, descubrimientos del Códice de Amenazas, idioma (<code>es-419</code> / <code>en-US</code> / <code>pt-BR</code>) y modo Audio Suave—se guarda <strong>localmente en tu dispositivo</strong> mediante Unity <code>PlayerPrefs</code>.
+        </p>
+        <p>
+          Podés eliminar todos los datos locales en cualquier momento borrando el almacenamiento de la app en los ajustes de tu teléfono o desinstalando el juego.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Publicidad y SDK de Google AdMob (Google UMP)</h2>
+        <p>
+          Cuando elegís ver un video con recompensa opcional, la aplicación utiliza el <strong>SDK de Google AdMob</strong>. Según tu región y preferencias de consentimiento, Google AdMob puede procesar:
+        </p>
+        <ul>
+          <li><strong>Identificadores del Dispositivo y Publicidad:</strong> ID de publicidad de Android (AAID) o IDFA/IDFV de Apple y App Set ID.</li>
+          <li><strong>Ubicación Aproximada y Red:</strong> Dirección IP (para determinar país/región por cumplimiento normativo y prevención de fraude).</li>
+          <li><strong>Interacciones y Diagnóstico:</strong> Impresiones, validación de recompensa y telemetría técnica de rendimiento del SDK.</li>
+        </ul>
+        <p>
+          <strong>Consentimiento GDPR / EEE / Reino Unido (Google UMP):</strong> En regiones reguladas, se muestra el diálogo oficial de <strong>Google User Messaging Platform (UMP)</strong> al iniciar para que elijas entre anuncios personalizados o no personalizados antes de realizar solicitudes publicitarias.
+        </p>
+        <p>
+          Podés consultar cómo Google trata la información en la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a> y en la guía de <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Privacidad de Google AdMob</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Compras Integradas (Google Play Billing y Apple StoreKit)</h2>
+        <p>
+          Las compras opcionales dentro del juego—como el paquete <em>Sin Anuncios + Velocidad x2.5 Permanente</em>, <em>Pack Inicial Cyber</em>, <em>Pase VIP A.E.G.I.S.</em> y <em>Bóvedas de Núcleos</em>—son procesadas exclusivamente por <strong>Google Play Billing</strong> (Android) o <strong>Apple App Store</strong> (iOS).
+        </p>
+        <p>
+          Nunca recibimos, vemos ni almacenamos datos de tarjetas de crédito, dirección de facturación ni credenciales bancarias. Solo recibimos tokens de confirmación anónimos para acreditar tus artículos digitales.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Tus Controles de Privacidad, Opt-Out y Revocación GDPR</h2>
+        <p>Mantenés el control total sobre tu privacidad en todo momento:</p>
+        <ul>
+          <li><strong>Ajustes dentro del Juego:</strong> Ingresá a <code>Taller -&gt; Ajustes de Privacidad</code> (<code>Workshop -&gt; Privacy Settings</code>) para revisar, modificar o revocar tu consentimiento de Google UMP cuando quieras.</li>
+          <li><strong>Control del Sistema Operativo:</strong> En Android, podés ir a <em>Ajustes -&gt; Google -&gt; Anuncios -&gt; Eliminar ID de publicidad</em>. En iOS, administrá <em>Ajustes -&gt; Privacidad y seguridad -&gt; Rastreo</em>.</li>
+          <li><strong>Experiencia Sin Anuncios:</strong> Adquirir el pase Sin Anuncios desactiva las solicitudes de videos publicitarios manteniendo todos los beneficios activos.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Privacidad de Menores (COPPA / Público Objetivo 13+)</h2>
+        <p>
+          Neon Node: Cyber Defense está dirigido a jugadores de <strong>13 años o más</strong>. No recopilamos intencionalmente datos personales de menores de 13 años (o la edad mínima legal aplicable en tu jurisdicción). Si creés que un menor nos envió datos mediante soporte técnico, escribinos para eliminarlos de inmediato.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Cambios y Contacto</h2>
+        <p>
+          Podemos actualizar esta Política de Privacidad para reflejar nuevas funciones o requisitos de las tiendas. La "Fecha de vigencia" al inicio de esta página indica siempre la versión más reciente.
+        </p>
+        <p>
+          ¿Consultas o solicitudes de privacidad? Escribinos a <a href="mailto:estebangrd@gmail.com">estebangrd@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Autonomous Studio — Neon Node: Cyber Defense. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var body = document.body;
+      var btnEn = document.getElementById('btn-en');
+      var btnEs = document.getElementById('btn-es');
+      if (lang === 'es') {
+        body.className = 'lang-es';
+        document.documentElement.lang = 'es';
+        btnEs.classList.add('active');
+        btnEn.classList.remove('active');
+      } else {
+        body.className = 'lang-en';
+        document.documentElement.lang = 'en';
+        btnEn.classList.add('active');
+        btnEs.classList.remove('active');
+      }
+    }
+
+    (function initLanguage() {
+      var navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+      if (navLang.indexOf('es') === 0) {
+        setLang('es');
+      }
+    })();
+  </script>
+</body>
+</html>

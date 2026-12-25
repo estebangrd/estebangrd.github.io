@@ -1,0 +1,15 @@
+# ==============================================================================
+# IAB Tech Lab app-ads.txt — Neon Node: Cyber Defense (com.autonomousstudio.neonnode)
+# ==============================================================================
+# DEPLOYMENT INSTRUCTIONS:
+# 1. Host this file at the ROOT of your developer website domain listed on
+#    Google Play Console / Apple App Store (e.g. https://yourdomain.com/app-ads.txt).
+# 2. FASE 2 ACTION REQUIRED: Replace `pub-0000000000000000` below with your real
+#    16-digit Google AdMob Publisher ID found in AdMob Console -> Settings -> Account Info.
+# 3. Verify crawl status inside AdMob Console -> Apps -> View all apps -> app-ads.txt.
+#
+# Format: <AD_SYSTEM_DOMAIN>, <PUBLISHER_ACCOUNT_ID>, <RELATIONSHIP>, <TAG_CERT_AUTHORITY_ID>
+# Google AdSense / AdMob TAG ID is always: f08c47fec0942fa0
+# ==============================================================================
+
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

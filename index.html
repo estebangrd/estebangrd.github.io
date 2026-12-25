@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#060B18" />
+  <title>Neon Node: Cyber Defense — Official Site</title>
+  <style>
+    :root {
+      --bg-deep: #050914;
+      --bg-card: #0c152b;
+      --cyan: #26e6ff;
+      --violet: #b366ff;
+      --gold: #ffd166;
+      --green: #38f2af;
+      --text-main: #edf4ff;
+      --text-muted: #9fb4d0;
+      --border: rgba(38, 230, 255, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(38, 230, 255, 0.14), transparent 38%),
+        radial-gradient(circle at 85% 25%, rgba(179, 102, 255, 0.14), transparent 42%),
+        var(--bg-deep);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px; margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img { width: 56px; height: 56px; border-radius: 14px; border: 1px solid var(--border); }
+    .brand h1 { font-size: 1.35rem; letter-spacing: 0.02em; }
+    .brand span { display: block; font-size: 0.85rem; color: var(--cyan); font-weight: 600; }
+    .lang-toggle {
+      display: inline-flex; background: rgba(5,9,20,0.85);
+      border: 1px solid var(--border); border-radius: 999px; padding: 3px;
+    }
+    .lang-toggle button {
+      border: none; background: transparent; color: var(--text-muted);
+      padding: 6px 14px; border-radius: 999px; cursor: pointer; font-weight: 700; font-size: 0.82rem;
+    }
+    .lang-toggle button.active { background: var(--cyan); color: #04101f; }
+    .hero {
+      background: linear-gradient(160deg, rgba(16, 27, 54, 0.94), rgba(7, 13, 28, 0.96));
+      border: 1px solid var(--border); border-radius: 20px; overflow: hidden;
+      box-shadow: 0 0 40px rgba(38, 230, 255, 0.12); margin-bottom: 24px;
+    }
+    .hero img.banner { width: 100%; display: block; max-height: 440px; object-fit: cover; }
+    .hero-body { padding: 28px 24px; }
+    .hero-body h2 { font-size: 1.75rem; margin-bottom: 10px; color: #ffffff; }
+    .hero-body p { color: var(--text-muted); font-size: 1.02rem; max-width: 72ch; margin-bottom: 20px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+    .pill {
+      font-size: 0.8rem; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+      border: 1px solid rgba(56, 242, 175, 0.4); color: var(--green); background: rgba(56, 242, 175, 0.08);
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block; text-decoration: none; font-weight: 700; padding: 12px 20px;
+      border-radius: 12px; font-size: 0.95rem; transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(90deg, var(--cyan), #4ff7d2); color: #04101f; }
+    .btn-secondary { border: 1px solid var(--border); color: var(--text-main); background: rgba(255,255,255,0.03); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px; margin-bottom: 24px;
+    }
+    .card {
+      background: var(--bg-card); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px; padding: 20px;
+    }
+    .card h3 { color: var(--cyan); font-size: 1rem; margin-bottom: 8px; }
+    .card p { color: var(--text-muted); font-size: 0.92rem; }
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.08); padding-top: 20px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      color: var(--text-muted); font-size: 0.88rem;
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="es"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline-block; }
+    span[data-lang="es"], a[data-lang="es"] { display: inline-block; }
+    body.en span[data-lang="es"], body.en a[data-lang="es"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <img src="assets/icon.png" alt="Neon Node: Cyber Defense Icon" />
+        <div>
+          <h1>Neon Node: Cyber Defense</h1>
+          <span>Autonomous Studio • Android</span>
+        </div>
+      </div>
+      <div class="lang-toggle" role="tablist" aria-label="Language switcher">
+        <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <section class="hero">
+      <img class="banner" src="assets/feature.png" alt="Neon Node: Cyber Defense Battle Arena" />
+      <div class="hero-body">
+        <h2 data-lang="es">Defiende la Ciudadela Hexagonal</h2>
+        <h2 data-lang="en">Defend the Hexagonal Citadel</h2>
+        <p data-lang="es">
+          Idle Tower Defense cyberpunk 2.5D con rayos Tesla en cadena, torretas orbitales, escudo giroscópico,
+          jefes colosales y progresión offline. Diseñado con una promesa clara: <strong>cero anuncios forzados</strong>.
+        </p>
+        <p data-lang="en">
+          A 2.5D cyberpunk Idle Tower Defense featuring Tesla chain arcs, orbital turrets, a rotating gyro shield,
+          colossal cyber bosses, and 24/7 offline mining. Built around one promise: <strong>zero forced ads</strong>.
+        </p>
+        <div class="pill-row">
+          <span class="pill" data-lang="es">Android • Google Play (Próximamente)</span>
+          <span class="pill" data-lang="en">Android • Google Play (Coming Soon)</span>
+          <span class="pill" data-lang="es">0 Anuncios Forzados</span>
+          <span class="pill" data-lang="en">0 Forced Ads</span>
+          <span class="pill">Calm Audio Mode</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="privacy-policy.html" data-lang="es">Política de Privacidad</a>
+          <a class="btn btn-primary" href="privacy-policy.html" data-lang="en">Privacy Policy</a>
+          <a class="btn btn-secondary" href="app-ads.txt">app-ads.txt</a>
+          <a class="btn btn-secondary" href="mailto:estebangrd@gmail.com" data-lang="es">Soporte</a>
+          <a class="btn btn-secondary" href="mailto:estebangrd@gmail.com" data-lang="en">Support</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3 data-lang="es">⚡ Combate 2.5D Evolutivo</h3>
+        <h3 data-lang="en">⚡ Evolving 2.5D Combat</h3>
+        <p data-lang="es">Transforma tu núcleo (Mk.I a Mk.III) con bobinas Tesla, bastiones, torretas orbitales y minas cuánticas.</p>
+        <p data-lang="en">Transform your core (Mk.I to Mk.III) with Tesla coils, armor bastions, orbital turrets, and quantum mines.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="es">👾 Jefes y Códice</h3>
+        <h3 data-lang="en">👾 Cyber Bosses &amp; Codex</h3>
+        <p data-lang="es">Derrota oleadas infinitas y jefes únicos como Kraken-01, Hydra-02 y Singularity Archon para ganar Núcleos.</p>
+        <p data-lang="en">Defeat endless waves and iconic bosses like Kraken-01, Hydra-02, and Singularity Archon to earn Cores.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="es">🛡️ Recompensas Opcionales</h3>
+        <h3 data-lang="en">🛡️ Opt-In Rewards Only</h3>
+        <p data-lang="es">Sin interrupciones entre oleadas. Mira videos solo cuando quieras duplicar tu cosecha offline o activar Turbo x2.5.</p>
+        <p data-lang="en">No surprise interstitials between waves. Watch rewarded videos only when you choose for 2x drops or Turbo x2.5.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Autonomous Studio — <code>com.autonomousstudio.neonnode</code></span>
+      <span>
+        <a href="privacy-policy.html" data-lang="es">Política de Privacidad</a>
+        <a href="privacy-policy.html" data-lang="en">Privacy Policy</a>
+        &nbsp;•&nbsp;
+        <a href="mailto:estebangrd@gmail.com">estebangrd@gmail.com</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
